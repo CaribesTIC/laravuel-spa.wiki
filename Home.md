@@ -14,7 +14,8 @@ Among its main characteristics we have:
 
 > * Using Vue-test-utils for testing app in run time.
 
-`<script setup lang="ts">
+```
+<script setup lang="ts">
 import { computed } from "vue"
 import { useRouter } from "vue-router"
 
@@ -46,4 +47,4 @@ const layout = computed(
     opacity:0;
   }
 </style>
-`
+```
